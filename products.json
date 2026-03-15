@@ -1,0 +1,20 @@
+[
+ {
+  "name":"Boat Wireless Earbuds",
+  "rating":4.2,
+  "price_amazon":"₹1299",
+  "price_flipkart":"₹1199",
+  "image":"https://m.media-amazon.com/images/I/61KNJav3S9L.jpg",
+  "amazon_link":"https://amazon.in",
+  "flipkart_link":"https://flipkart.com"
+ },
+ {
+  "name":"Noise Smartwatch",
+  "rating":4.1,
+  "price_amazon":"₹1999",
+  "price_flipkart":"₹1899",
+  "image":"https://m.media-amazon.com/images/I/61epn29QG0L.jpg",
+  "amazon_link":"https://amazon.in",
+  "flipkart_link":"https://flipkart.com"
+ }
+]
